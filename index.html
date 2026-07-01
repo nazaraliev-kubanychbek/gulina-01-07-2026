@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Романтичное приглашение на свидание для Гулины">
+    <title>Приглашение для Гулины</title>
+    <link rel="stylesheet" href="./style.css">
+        <!-- Fancybox (for image lightbox) -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/fancybox/3.5.7/jquery.fancybox.min.css" />
+</head>
+<body>
+    <div class="background-glow glow-one"></div>
+    <div class="background-glow glow-two"></div>
+
+    <!-- Welcome overlay -->
+    <div id="welcome-overlay" class="welcome-overlay" aria-hidden="false">
+        <div class="welcome-card">
+            <h2>Приглашение для Гулины</h2>
+            <p>У меня есть для тебя особенный день. Нажми, чтобы открыть приглашение.</p>
+            <button id="open-invite" class="cta">Открыть приглашение</button>
+        </div>
+    </div>
+
+    <div class="photo-layer" aria-hidden="true">
+        <div class="photo-item photo-1"></div>
+        <div class="photo-item photo-2"></div>
+        <div class="photo-item photo-3"></div>
+        <div class="photo-item photo-4"></div>
+        <div class="photo-item photo-5"></div>
+        <div class="photo-item photo-6"></div>
+        <div class="photo-item photo-7"></div>
+        <div class="photo-item photo-8"></div>
+        <div class="photo-item photo-9"></div>
+        <div class="photo-item photo-10"></div>
+        <div class="photo-item photo-11"></div>
+        <div class="photo-item photo-12"></div>
+        <div class="photo-item photo-13"></div>
+        <div class="photo-item photo-14"></div>
+        <div class="photo-item photo-15"></div>
+        <div class="photo-item photo-16"></div>
+        <div class="photo-item photo-17"></div>
+        <div class="photo-item photo-18"></div>
+        <div class="photo-item photo-19"></div>
+        <div class="photo-item photo-20"></div>
+        <div class="photo-item photo-21"></div>
+        <div class="photo-item photo-22"></div>
+        <div class="photo-item photo-23"></div>
+        <div class="photo-item photo-24"></div>
+        <div class="photo-item photo-25"></div>
+        <div class="photo-item photo-26"></div>
+        <div class="photo-item photo-27"></div>
+        <div class="photo-item photo-28"></div>
+        <div class="photo-item photo-29"></div>
+        <div class="photo-item photo-30"></div>
+        <div class="photo-item photo-31"></div>
+        <div class="photo-item photo-32"></div>
+        <div class="photo-item photo-33"></div>
+        <div class="photo-item photo-34"></div>
+        <div class="photo-item photo-35"></div>
+        <div class="photo-item photo-36"></div>
+        <div class="photo-item photo-37"></div>
+        <div class="photo-item photo-38"></div>
+        <div class="photo-item photo-39"></div>
+        <div class="photo-item photo-40"></div>
+        <div class="photo-item photo-41"></div>
+        <div class="photo-item photo-42"></div>
+        <div class="photo-item photo-43"></div>
+        <div class="photo-item photo-44"></div>
+        <div class="photo-item photo-45"></div>
+        <div class="photo-item photo-46"></div>
+        <div class="photo-item photo-47"></div>
+        <div class="photo-item photo-48"></div>
+        <div class="photo-item photo-49"></div>
+        <div class="photo-item photo-50"></div>
+        <div class="photo-item photo-51"></div>
+        <div class="photo-item photo-52"></div>
+        <div class="photo-item photo-53"></div>
+        <div class="photo-item photo-54"></div>
+        <div class="photo-item photo-55"></div>
+        <div class="photo-item photo-56"></div>
+        <div class="photo-item photo-57"></div>
+        <div class="photo-item photo-58"></div>
+        <div class="photo-item photo-59"></div>
+        <div class="photo-item photo-60"></div>
+        <div class="photo-item photo-61"></div>
+        <div class="photo-item photo-62"></div>
+        <div class="photo-item photo-63"></div>
+        <div class="photo-item photo-64"></div>
+        <div class="photo-item photo-65"></div>
+        <div class="photo-item photo-66"></div>
+        <div class="photo-item photo-67"></div>
+        <div class="photo-item photo-68"></div>
+        <div class="photo-item photo-69"></div>
+        <div class="photo-item photo-70"></div>
+        <div class="photo-item photo-71"></div>
+        <div class="photo-item photo-72"></div>
+        <div class="photo-item photo-73"></div>
+        <div class="photo-item photo-74"></div>
+        <div class="photo-item photo-75"></div>
+        <div class="photo-item photo-76"></div>
+        <div class="photo-item photo-77"></div>
+        <div class="photo-item photo-78"></div>
+        <div class="photo-item photo-79"></div>
+        <div class="photo-item photo-80"></div>
+        <div class="photo-item photo-81"></div>
+        <div class="photo-item photo-82"></div>
+        <div class="photo-item photo-83"></div>
+        <div class="photo-item photo-84"></div>
+        <div class="photo-item photo-85"></div>
+        <div class="photo-item photo-86"></div>
+        <div class="photo-item photo-87"></div>
+    </div>
+
+    <main class="invite-card">
+        <div class="heart-icon">❤</div>
+        <p class="eyebrow">Романтическое приглашение</p>
+        <h1>Гулина, я хочу провести с тобой завтра целый день</h1>
+        <p class="description">
+            Только ты и я — мы будем гулять, есть вкусную еду, наслаждаться каждым мгновением
+            вместе и создавать нежные, тёплые воспоминания. Я с утра заберу тебя с собой,
+            а вечером аккуратно отвезу тебя домой, чтобы этот день остался в сердце как
+            один из самых красивых.
+        </p>
+
+        <div class="details">
+            <div class="detail-pill">
+                <span>📅</span>
+                <strong>Завтра</strong>
+            </div>
+            <div class="detail-pill">
+                <span>✨</span>
+                <strong>Целый день вместе</strong>
+            </div>
+        </div>
+
+        <div class="signature">
+            <span>С любовью,</span>
+            <strong>Кубанычбек</strong>
+            <span>для</span>
+            <strong>Гулины</strong>
+        </div>
+
+        <a href="#" class="cta">Принять приглашение</a>
+    </main>
+
+    <!-- Mobile slider (visible on small screens) -->
+    <div class="mobile-slider" aria-hidden="true">
+        <button class="ms-arrow ms-prev" aria-label="Previous">‹</button>
+        <div class="ms-track" id="ms-track" role="list"></div>
+        <button class="ms-arrow ms-next" aria-label="Next">›</button>
+    </div>
+
+    <!-- jQuery + Fancybox scripts -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/fancybox/3.5.7/jquery.fancybox.min.js"></script>
+
+    <!-- background audio (will be played after user opens invite) -->
+    <audio id="bg-audio" src="Toshi_-_Kereksin_maga_(SkySound.cc).mp3" loop preload="auto"></audio>
+
+    <script>
+        // list of images in the images/ folder
+        const images = [
+            "images/photo_2026-05-03_16-16-21.jpg",
+            "images/photo_2026-05-03_16-17-04.jpg",
+            "images/photo_2026-05-03_16-17-06.jpg",
+            "images/photo_2026-05-03_16-17-18.jpg",
+            "images/photo_2026-05-03_16-17-21.jpg",
+            "images/photo_2026-05-03_16-17-23.jpg",
+            "images/photo_2026-05-03_16-17-25.jpg",
+            "images/photo_2026-05-03_16-17-36.jpg",
+            "images/photo_2026-05-03_16-17-41.jpg",
+            "images/photo_2026-05-03_16-17-46.jpg",
+            "images/photo_2026-05-03_16-18-00.jpg",
+            "images/photo_2026-05-03_16-18-26.jpg",
+            "images/photo_2026-05-03_16-18-28.jpg",
+            "images/photo_2026-05-03_16-18-30.jpg",
+            "images/photo_2026-05-03_16-18-32.jpg",
+            "images/photo_2026-05-03_16-18-35.jpg",
+            "images/photo_2026-05-03_16-18-38.jpg",
+            "images/photo_2026-05-03_16-18-44.jpg",
+            "images/photo_2026-05-03_16-18-47.jpg",
+            "images/photo_2026-05-03_16-18-50.jpg",
+            "images/photo_2026-05-03_16-18-56.jpg",
+            "images/photo_2026-05-03_16-19-05.jpg",
+            "images/photo_2026-05-03_16-19-07.jpg",
+            "images/photo_2026-05-03_16-19-08.jpg",
+            "images/photo_2026-05-03_16-19-11.jpg",
+            "images/photo_2026-05-03_16-19-26.jpg",
+            "images/photo_2026-05-03_16-19-28.jpg",
+            "images/photo_2026-05-03_16-19-32.jpg",
+            "images/photo_2026-05-03_16-19-35.jpg",
+            "images/photo_2026-05-03_16-19-39.jpg",
+            "images/photo_2026-05-03_16-19-42.jpg",
+            "images/photo_2026-05-03_16-19-47.jpg",
+            "images/photo_2026-05-03_16-19-50.jpg",
+            "images/photo_2026-05-03_16-19-53.jpg",
+            "images/photo_2026-05-03_16-19-56.jpg",
+            "images/photo_2026-05-03_16-19-59.jpg",
+            "images/photo_2026-05-03_16-20-02.jpg",
+            "images/photo_2026-05-03_16-20-08.jpg",
+            "images/photo_2026-05-03_16-20-13.jpg",
+            "images/photo_2026-05-03_16-20-15.jpg",
+            "images/photo_2026-05-03_16-20-18.jpg",
+            "images/photo_2026-05-03_16-20-19.jpg",
+            "images/photo_2026-05-03_16-20-21.jpg",
+            "images/photo_2026-05-03_16-20-26.jpg",
+            "images/photo_2026-05-03_16-20-30.jpg",
+            "images/photo_2026-05-03_16-20-37.jpg",
+            "images/photo_2026-05-03_16-20-39.jpg",
+            "images/photo_2026-05-03_16-20-46.jpg",
+            "images/photo_2026-05-03_16-20-51.jpg",
+            "images/photo_2026-05-03_16-20-54.jpg",
+            "images/photo_2026-05-03_16-20-57.jpg",
+            "images/photo_2026-05-03_16-21-01.jpg",
+            "images/photo_2026-05-03_16-21-04.jpg",
+            "images/photo_2026-05-03_16-21-08.jpg",
+            "images/photo_2026-05-03_16-21-14.jpg",
+            "images/photo_2026-05-03_16-21-17.jpg",
+            "images/photo_2026-05-03_16-21-21.jpg",
+            "images/photo_2026-05-03_16-21-24.jpg",
+            "images/photo_2026-05-03_16-21-26.jpg",
+            "images/photo_2026-05-03_16-21-36.jpg",
+            "images/photo_2026-05-03_16-21-39.jpg",
+            "images/photo_2026-05-03_16-21-40.jpg",
+            "images/photo_2026-05-03_16-21-45.jpg",
+            "images/photo_2026-05-03_16-21-50.jpg",
+            "images/photo_2026-05-03_16-21-57.jpg",
+            "images/photo_2026-05-03_16-22-01.jpg",
+            "images/photo_2026-05-03_16-22-06.jpg",
+            "images/photo_2026-05-03_16-22-08.jpg",
+            "images/photo_2026-05-03_16-22-16.jpg",
+            "images/photo_2026-05-03_16-22-20.jpg"
+        ];
+
+        // populate slider track
+        const track = document.getElementById('ms-track');
+        images.forEach((src, i) => {
+            const a = document.createElement('a');
+            a.href = src;
+            a.setAttribute('data-fancybox', 'gallery');
+            a.setAttribute('data-caption', `Фото ${i+1}`);
+            a.className = 'ms-thumb';
+            const img = document.createElement('img');
+            img.src = src;
+            img.alt = `Фото ${i+1}`;
+            a.appendChild(img);
+            track.appendChild(a);
+        });
+
+        // slider navigation: index-based (one large image visible), autoplay
+        (function(){
+            const prev = document.querySelector('.ms-prev');
+            const next = document.querySelector('.ms-next');
+            let thumbGap = 14;
+            let thumbWidth = 72; // fallback (will be refreshed)
+            let currentIndex = 0;
+
+            function refreshThumbWidth(){
+                const first = track.querySelector('.ms-thumb');
+                if(first) thumbWidth = Math.round(first.getBoundingClientRect().width + thumbGap);
+            }
+
+            prev.addEventListener('click', ()=>{ currentIndex = (currentIndex - 1 + images.length) % images.length; track.scrollTo({ left: currentIndex * thumbWidth, behavior: 'smooth' }); });
+            next.addEventListener('click', ()=>{ currentIndex = (currentIndex + 1) % images.length; track.scrollTo({ left: currentIndex * thumbWidth, behavior: 'smooth' }); });
+
+            // sync index on manual scroll
+            let scrollTimeout = null;
+            track.addEventListener('scroll', ()=>{
+                if(scrollTimeout) clearTimeout(scrollTimeout);
+                scrollTimeout = setTimeout(()=>{
+                    const idx = Math.round(track.scrollLeft / Math.max(1, thumbWidth));
+                    currentIndex = Math.min(Math.max(0, idx), images.length - 1);
+                }, 80);
+            });
+
+            // autoplay
+            let autoplay = true;
+            let interval = null;
+            function startAutoplay(){ if(interval) clearInterval(interval); interval = setInterval(()=>{ currentIndex = (currentIndex + 1) % images.length; track.scrollTo({ left: currentIndex * thumbWidth, behavior: 'smooth' }); }, 3000); }
+            function stopAutoplay(){ if(interval) clearInterval(interval); interval = null; }
+
+            track.addEventListener('mouseenter', stopAutoplay);
+            track.addEventListener('mouseleave', ()=>{ if(autoplay) startAutoplay(); });
+            track.addEventListener('touchstart', stopAutoplay, {passive:true});
+            track.addEventListener('touchend', ()=>{ if(autoplay) startAutoplay(); }, {passive:true});
+
+            window.addEventListener('resize', ()=>{ refreshThumbWidth(); track.scrollTo({ left: currentIndex * thumbWidth }); });
+            setTimeout(()=>{ refreshThumbWidth(); if(autoplay) startAutoplay(); }, 200);
+        })();
+
+        // init fancybox (jQuery required)
+        if (window.jQuery && jQuery.fancybox) {
+            jQuery('[data-fancybox="gallery"]').fancybox({
+                buttons: [ "zoom", "close" ],
+                loop: true
+            });
+        }
+
+        // Welcome overlay logic
+        (function(){
+            const overlay = document.getElementById('welcome-overlay');
+            const openBtn = document.getElementById('open-invite');
+            const audio = document.getElementById('bg-audio');
+            openBtn.addEventListener('click', ()=>{
+                // play audio (user gesture allows autoplay)
+                audio.play().catch(()=>{});
+                // hide overlay with fade
+                overlay.style.transition = 'opacity 320ms ease';
+                overlay.style.opacity = 0;
+                overlay.setAttribute('aria-hidden', 'true');
+                setTimeout(()=>{ overlay.style.display = 'none'; }, 340);
+            });
+
+            // wire Accept button to WhatsApp
+            const accept = document.querySelector('.cta[href="#"]') || document.querySelector('.cta');
+            if(accept){
+                accept.addEventListener('click', (e)=>{
+                    e.preventDefault();
+                    const phone = '996509996474';
+                    const text = 'Я согласна❤️';
+                    const url = `https://wa.me/${phone}?text=` + encodeURIComponent(text);
+                    window.open(url, '_blank');
+                });
+            }
+        })();
+    </script>
+</body>
+</html>
