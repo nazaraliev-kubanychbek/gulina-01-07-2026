@@ -317,6 +317,8 @@
             if(accept){
                 accept.addEventListener('click', (e)=>{
                     e.preventDefault();
+                    // stop background audio
+                    try{ audio.pause(); audio.currentTime = 0; }catch(err){}
                     const phone = '996509996474';
                     const text = 'Я согласна❤️';
                     const url = `https://wa.me/${phone}?text=` + encodeURIComponent(text);
